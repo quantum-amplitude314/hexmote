@@ -16,6 +16,7 @@ https://hexmote.quantum-amplitude.tech
 bun install
 cp apps/api/.dev.vars.example apps/api/.dev.vars     # once
 cp apps/web/.env.example apps/web/.env.development   # once
+cp apps/api/wrangler.example.jsonc apps/api/wrangler.jsonc   # once
 cp apps/web/wrangler.example.jsonc apps/web/wrangler.jsonc   # once, set routes and WEB_ORIGIN
 bun run dev                                          # API on :8787, web on :3000
 ```

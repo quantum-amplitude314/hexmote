@@ -7,6 +7,8 @@
   "routes": [{ "pattern": "hexmote.example.com", "custom_domain": true }],
   "workers_dev": false,
   "preview_urls": false,
+  // Kick-off default; caps what a runaway or abusive request can cost.
+  "limits": { "cpu_ms": 3000 },
   "vars": { "WEB_ORIGIN": "https://hexmote.example.com" },
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [
