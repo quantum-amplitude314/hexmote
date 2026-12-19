@@ -42,6 +42,7 @@ Dependencies point inward: api → application → domain.
 ## Canvas Durable Object
 
 One canvas = one Durable Object = one event stream.
+
 - Commands: read the stream, replay, decide, append at `expectedVersion` in one SQLite transaction
 - No locks or deadlocks: the Durable Object runs one request at a time; `expectedVersion` is the backstop
 - Read model: `CanvasView` in memory, updated right after each append, so never behind the stream

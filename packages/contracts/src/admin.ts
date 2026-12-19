@@ -17,8 +17,6 @@ export type BudgetFreezeRefusal = { status: "refused"; reason: "budgetFreeze" };
 export type DeleteResult = { status: "deleted" } | BudgetFreezeRefusal;
 
 export type ResetResult =
-  | { status: "reset" }
-  | BudgetFreezeRefusal
-  | { status: "refused"; reason: "noCanvas" };
+  { status: "reset" } | BudgetFreezeRefusal | { status: "refused"; reason: "noCanvas" };
 
 export type AdminResult = Decision | DeleteResult | ResetResult;

@@ -1,11 +1,15 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
+  // The version is a placeholder: `biome migrate --write` syncs it with the installed Biome.
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+  // Ignored paths come from .gitignore, .git/info/exclude and .ignore.
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "formatter": { "enabled": true, "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
   "linter": { "enabled": true, "rules": { "preset": "recommended" } },
-  "css": { "parser": { "tailwindDirectives": true } },
   "assist": { "enabled": true, "actions": { "source": { "organizeImports": "on" } } },
+  "html": { "formatter": { "enabled": true } },
+  "markdown": { "formatter": { "enabled": true }, "linter": { "enabled": true } },
   "javascript": {
     "formatter": { "quoteStyle": "double", "semicolons": "always", "trailingCommas": "all" }
-  }
+  },
+  "css": { "parser": { "tailwindDirectives": true } }
 }

@@ -3,17 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "exports": {
     ".": "./src/index.ts",
     "./testing": "./src/testing/fixtures.ts"
   },
   "scripts": {
     "test": "bun test",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsrs --noEmit"
   },
   "devDependencies": {
     "@types/bun": "catalog:",
+    "tsrs": "catalog:",
     "typescript": "catalog:"
   },
   "trustedDependencies": []

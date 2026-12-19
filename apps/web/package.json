@@ -3,15 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "NEXT_DEV_WRANGLER_ENV=preview next dev",
     "build": "next build",
     "build:worker": "./scripts/build-worker.sh",
     "preview": "NEXT_DEV_WRANGLER_ENV=preview bun run build:worker --env preview && opennextjs-cloudflare preview --env preview --port 3000",
     "deploy": "bun run build:worker && opennextjs-cloudflare deploy",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
-    "typecheck": "bun run cf-typegen && next typegen && tsc --noEmit",
+    "typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts && next typegen",
+    "typecheck": "tsrs --noEmit",
     "test": "bun test src"
   },
   "dependencies": {
@@ -38,6 +38,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.3.3",
+    "tsrs": "catalog:",
     "typescript": "catalog:",
     "wrangler": "^4.152.0"
   },

@@ -11,8 +11,7 @@ export type Rejection =
   | { reason: "canvasCompleted" };
 
 export type Decision =
-  | { status: "accepted"; events: CanvasEvent[] }
-  | { status: "rejected"; rejection: Rejection };
+  { status: "accepted"; events: CanvasEvent[] } | { status: "rejected"; rejection: Rejection };
 
 export const accepted = (events: CanvasEvent[]) => {
   const decision: Decision = { status: "accepted", events };

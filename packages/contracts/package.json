@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "exports": {
     ".": "./src/index.ts"
   },
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
     "@hexmote/domain": "workspace:*",
@@ -17,6 +17,7 @@
   },
   "devDependencies": {
     "@types/bun": "catalog:",
+    "tsrs": "catalog:",
     "typescript": "catalog:"
   },
   "trustedDependencies": []

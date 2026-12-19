@@ -24,8 +24,4 @@ export type CanvasUnfrozen = { type: "CanvasUnfrozen"; reason: FreezeReason; at:
 export type CanvasCompleted = { type: "CanvasCompleted"; at: number; resetAt: number };
 
 export type CanvasEvent =
-  | CanvasCreated
-  | CellPainted
-  | CanvasFrozen
-  | CanvasUnfrozen
-  | CanvasCompleted;
+  CanvasCreated | CellPainted | CanvasFrozen | CanvasUnfrozen | CanvasCompleted;
