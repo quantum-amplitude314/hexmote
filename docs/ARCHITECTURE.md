@@ -4,7 +4,7 @@
 
 | Layer          | Choice                                         |
 | -------------- | ---------------------------------------------- |
-| Monorepo       | Bun workspaces, Turbo, Biome, tsc              |
+| Monorepo       | Bun workspaces, Turbo, Biome, tsrs             |
 | Web            | Next.js on Cloudflare Workers through OpenNext |
 | API            | Hono + oRPC contract                           |
 | Canvas         | One SQLite-backed Durable Object per canvas    |
