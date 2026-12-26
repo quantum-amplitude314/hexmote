@@ -10,7 +10,7 @@
   // Kick-off default; caps what a runaway or abusive request can cost.
   "limits": { "cpu_ms": 1000 },
   "observability": { "enabled": true, "issues": { "enabled": true } },
-  "vars": { "COOLDOWN_MS": "5000", "RESET_AFTER_MS": "21600000" },
+  "vars": { "COOLDOWN_MS": "2000", "RESET_AFTER_MS": "21600000" },
   "secrets": {
     "required": [
       "SESSION_SIGNING_KEY",
